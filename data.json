@@ -1,0 +1,93 @@
+{
+  "categories": [
+    { "id": "pizza", "name": "Pizza", "icon": "🍕" },
+    { "id": "pasta", "name": "Pasta", "icon": "🍝" },
+    { "id": "drinks", "name": "Drinks", "icon": "🥤" },
+    { "id": "burgers", "name": "Burgers", "icon": "🍔" },
+    { "id": "chicken", "name": "Chicken", "icon": "🍗" }
+  ],
+  "restaurant": {
+    "name": "Papa's Pizza",
+    "rating": 4.5,
+    "status": "Open",
+    "delivery_time": "25 Mins",
+    "logo": "Logo_Papa's_Pizza.jpg"
+  },
+  "products": [
+    {
+      "id": "p1",
+      "categoryId": "pizza",
+      "name": "Italian Supreme",
+      "description": "Pizza Sauce, Tomato, Green Pepper, Black Olives, Beef Pepperoni, Parsley, Sun Dried Tomato, Mozzarella Cheese",
+      "image": "Italian_Supreme.jpg",
+      "basePrice": 19.99,
+      "sizes": [
+        { "id": "l", "name": "Large 13,5\"", "price": 19.99 },
+        { "id": "s", "name": "Small 9,5\"", "price": 10.99 },
+        { "id": "m", "name": "Medium 11,5\"", "price": 15.99 }
+      ],
+      "addons": [
+        { "id": "a1", "name": "Extra Cheese", "price": 1.00 },
+        { "id": "a2", "name": "Chicken", "price": 1.00 }
+      ]
+    },
+    {
+      "id": "p2",
+      "categoryId": "pizza",
+      "name": "Kimchi BBQ Chicken",
+      "description": "Spicy Kimchi, BBQ Chicken breast, Onions, Green Peppers, Mozzarella.",
+      "image": "Kimchi_BBQ_Chicken.jpg",
+      "basePrice": 19.99,
+      "sizes": [
+        { "id": "l", "name": "Large 13,5\"", "price": 19.99 },
+        { "id": "s", "name": "Small 9,5\"", "price": 10.99 },
+        { "id": "m", "name": "Medium 11,5\"", "price": 15.99 }
+      ],
+      "addons": [
+        { "id": "a1", "name": "Extra Cheese", "price": 1.00 }
+      ]
+    },
+    {
+      "id": "p3",
+      "categoryId": "pizza",
+      "name": "Peri-Peri",
+      "description": "Peri-Peri chicken, spicy sauce, bell peppers, mozzarella.",
+      "image": "Peri-Peri_Pizza.jpg",
+      "basePrice": 19.99,
+      "sizes": [
+        { "id": "l", "name": "Large 13,5\"", "price": 19.99 },
+        { "id": "s", "name": "Small 9,5\"", "price": 10.99 },
+        { "id": "m", "name": "Medium 11,5\"", "price": 15.99 }
+      ],
+      "addons": [
+        { "id": "a1", "name": "Extra Cheese", "price": 1.00 }
+      ]
+    },
+    {
+      "id": "p4",
+      "categoryId": "pasta",
+      "name": "Bolognese Pasta",
+      "description": "Rich beef ragu, parmesan cheese, and fresh herbs.",
+      "image": "Pasta_Bolognese.jpg",
+      "basePrice": 12.99,
+      "sizes": [
+        { "id": "reg", "name": "Regular", "price": 12.99 },
+        { "id": "large", "name": "Large", "price": 15.99 }
+      ],
+      "addons": []
+    },
+    {
+      "id": "p5",
+      "categoryId": "drinks",
+      "name": "Coca Cola",
+      "description": "Classic refreshing cola.",
+      "image": "cocaCola.jpg",
+      "basePrice": 2.50,
+      "sizes": [
+        { "id": "330ml", "name": "330ml", "price": 2.50 },
+        { "id": "500ml", "name": "500ml", "price": 3.50 }
+      ],
+      "addons": []
+    }
+  ]
+}
